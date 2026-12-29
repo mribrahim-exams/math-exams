@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MR / Ibrahim Ragab - Math Exams</title>
+<meta name="description" content="Solve real SAT and EST exams online. Your score and the correct answers appear the moment you finish.">
+<meta property="og:title" content="MR / Ibrahim Ragab - Math Exams">
+<meta property="og:description" content="Solve real SAT and EST exams online. Your score and the correct answers appear the moment you finish.">
+<meta property="og:image" content="photos/ibrahim.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="photos/ibrahim.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form name="exam-start" netlify netlify-honeypot="bot-field" hidden>
+  <input type="text" name="student">
+  <input type="tel" name="phone">
+  <input type="text" name="exam">
+  <input type="text" name="bot-field">
+</form>
+<form name="exam-finish" netlify netlify-honeypot="bot-field" hidden>
+  <input type="text" name="student">
+  <input type="tel" name="phone">
+  <input type="text" name="exam">
+  <input type="text" name="score">
+  <input type="text" name="pct">
+  <input type="text" name="bot-field">
+</form>
+<div id="app"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
